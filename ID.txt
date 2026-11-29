@@ -1,7 +1,6 @@
 103.150.192.28,443,ID,PT Biznet Gio Nusantara
 103.193.179.158,443,ID,PT Nara Cakra Studio
 103.54.217.41,10688,ID,PT Mora Telematika Indonesia
-116.212.73.46,443,ID,PT Deneva
 118.151.222.66,17317,ID,PT Centrin Online Prima
 119.235.252.35,46260,ID,PT Raja Sepadan Abadi
 147.139.139.151,587,ID,Alibaba Cloud  ID

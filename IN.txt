@@ -11,6 +11,7 @@
 140.238.225.218,80,IN,Oracle Public Cloud
 140.238.243.203,443,IN,Oracle Corporation
 143.110.188.241,443,IN,GCore Labs Customer assignment
+143.244.138.114,443,IN,DigitalOcean LLC
 152.70.76.104,46000,IN,Oracle Corporation
 157.20.27.130,8443,IN,MANNDESHI GURU NET PRIVATE LIMITED
 157.20.27.35,443,IN,
@@ -45,14 +46,13 @@
 5.253.30.228,443,IN,BEAFORT LIMITED
 52.66.200.252,443,IN,Amazoncom Inc
 64.227.164.129,443,IN,DigitalOcean LLC
-65.2.215.47,8443,IN,Amazoncom Inc
 65.2.215.47,443,IN,Amazoncom Inc
+65.2.215.47,8443,IN,Amazoncom Inc
 65.20.80.121,443,IN,The Constant Company LLC
 65.20.80.227,443,IN,The Constant Company LLC
 65.20.85.14,443,IN,The Constant Company LLC
 65.20.87.219,443,IN,The Constant Company LLC
 68.233.107.29,443,IN,Oracle Corporation
-68.233.109.59,2087,IN,Oracle Corporation
 72.60.223.48,8443,IN,HOSTINGER IN
 94.136.185.7,8443,IN,Contabo Asia Private Limited
 98.70.26.236,443,IN,Microsoft Corporation
