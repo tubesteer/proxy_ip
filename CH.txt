@@ -13,11 +13,11 @@
 141.227.139.175,443,CH,OVH CH
 141.227.149.108,443,CH,OVH CH
 141.227.149.145,443,CH,OVH CH
-146.70.233.11,2083,CH,M247 LTD Zurich Infrastructure
 146.70.233.11,443,CH,M247 LTD Zurich Infrastructure
+146.70.233.11,2083,CH,M247 LTD Zurich Infrastructure
 146.70.233.25,443,CH,M247 Europe  Zurich Infrastructure
-146.70.233.51,2083,CH,M247 LTD Zurich Infrastructure
 146.70.233.51,443,CH,M247 LTD Zurich Infrastructure
+146.70.233.51,2083,CH,M247 LTD Zurich Infrastructure
 146.70.71.157,443,CH,M247 LTD Zurich
 151.241.252.42,443,CH,WebPros International GmbH
 151.241.254.22,443,CH,WebPros International GmbH
@@ -43,6 +43,7 @@
 179.237.82.177,8443,CH,Infomaniak Network SA
 179.237.83.141,8443,CH,Infomaniak Network SA
 179.237.87.154,443,CH,Infomaniak Network SA
+179.237.87.184,443,CH,Infomaniak Network SA
 179.237.99.57,443,CH,Infomaniak Network SA
 179.255.191.20,443,CH,IT Hostline Ltd
 179.255.191.82,443,CH,IT Hostline Ltd
@@ -52,7 +53,6 @@
 185.189.151.111,8443,CH,servinga GmbH
 185.191.239.218,443,CH,Fidel Ernesto Geronimo Ramirez trading as Global Business Consulting Geronimo Ramirez
 185.195.69.158,443,CH,Datasource AG
-185.195.69.200,8443,CH,Datasource AG
 185.195.69.72,443,CH,Datasource AG
 185.218.204.205,443,CH,HOSTKEY BV
 185.234.213.169,443,CH,Misaka Network Inc
@@ -61,7 +61,6 @@
 193.108.55.90,8443,CH,Infomaniak Network SA
 193.228.128.110,443,CH,GLOBAL INTERNET SOLUTIONS LLC
 194.154.29.151,8443,CH,Datasource AG
-194.154.29.245,443,CH,Datasource AG
 194.154.29.72,443,CH,Datasource AG
 195.141.59.27,443,CH,Trueb AG
 199.68.196.203,443,CH,Datasource AG
@@ -91,24 +90,24 @@
 45.90.59.18,443,CH,Green Floid LLC
 45.90.59.186,443,CH,Green Floid LLC
 45.91.92.104,2087,CH,Prinode AB
+66.163.116.182,443,CH,GTHost
 79.132.141.219,443,CH,wwwfornexcom Fornex Hosting SL
 80.68.159.43,443,CH,Friendhosting LTD
 82.21.4.172,443,CH,UPNETWORK Srl
 83.228.193.162,443,CH,Infomaniak Network SA
 83.228.193.162,8443,CH,Infomaniak Network SA
-83.228.193.177,443,CH,Infomaniak Network SA
 83.228.193.177,8443,CH,Infomaniak Network SA
-83.228.193.188,8443,CH,Infomaniak Network SA
+83.228.193.177,443,CH,Infomaniak Network SA
 83.228.193.188,443,CH,Infomaniak Network SA
-83.228.193.229,8443,CH,Infomaniak Network SA
+83.228.193.188,8443,CH,Infomaniak Network SA
 83.228.193.229,443,CH,Infomaniak Network SA
-83.228.198.53,8443,CH,Infomaniak Network SA
+83.228.193.229,8443,CH,Infomaniak Network SA
 83.228.198.53,443,CH,Infomaniak Network SA
+83.228.198.53,8443,CH,Infomaniak Network SA
 83.228.199.3,443,CH,Infomaniak Network SA
 83.228.207.11,443,CH,Infomaniak Network SA
 83.228.207.179,443,CH,Infomaniak Network SA
 83.228.217.38,8443,CH,Infomaniak Network SA
-83.228.221.170,443,CH,Infomaniak Network SA
 83.228.240.71,443,CH,Infomaniak Network SA
 83.228.242.220,443,CH,Infomaniak Network SA
 84.234.17.132,443,CH,Infomaniak Network SA

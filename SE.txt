@@ -26,7 +26,6 @@
 176.126.70.131,2053,SE,HostHatch LLC
 176.126.84.104,8443,SE,Prinode AB
 185.130.46.91,443,SE,Privex Sweden General Customers
-185.153.180.9,443,SE,Baykov Ilya Sergeevich
 185.159.75.65,443,SE,OMC COMPUTERS  COMMUNICATIONS LTD
 185.186.78.15,443,SE,oneprovidercom  Stockholm Infrastructure
 185.193.126.248,443,SE,Materialism srl
@@ -50,6 +49,7 @@
 213.21.246.78,443,SE,AEZA GROUP LLC
 213.21.252.238,443,SE,AEZA GROUP LLC
 31.192.244.235,443,SE,Baxet Group Inc
+31.220.15.39,2083,SE,HostHatch LLC
 37.203.209.18,8443,SE,Angelnet Limited
 37.203.209.26,443,SE,Angelnet Limited
 37.203.209.42,443,SE,ggyynl
@@ -62,8 +62,9 @@
 45.158.116.117,443,SE,Materialism srl
 45.82.80.96,443,SE,Internetport Sweden AB
 45.9.18.119,443,SE,Baykov Ilya Sergeevich
-46.249.103.176,443,SE,Deployish Limited
+46.246.97.51,8443,SE,BlueVPS OU Url httpswwwbluevpscom
 46.249.103.176,2083,SE,Deployish Limited
+46.249.103.176,443,SE,Deployish Limited
 46.249.103.50,443,SE,Deployish Limited
 5.175.236.36,443,SE,Switzerland infrastructure
 5.175.236.4,443,SE,Switzerland infrastructure
@@ -87,8 +88,8 @@
 70.34.204.111,8443,SE,Vultr Sweden
 70.34.214.142,8443,SE,Vultr Sweden
 70.34.214.205,443,SE,Vultr Sweden
-70.34.216.64,2053,SE,The Constant Company LLC
 70.34.216.64,2083,SE,The Constant Company LLC
+70.34.216.64,2053,SE,The Constant Company LLC
 77.221.137.230,443,SE,AEZA GROUP LLC
 77.221.139.155,2053,SE,AEZA GROUP LLC
 77.221.139.39,443,SE,AEZA GROUP LLC

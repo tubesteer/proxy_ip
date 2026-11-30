@@ -11,8 +11,8 @@
 159.253.21.82,443,EE,IPv6 network for hosting services
 159.253.23.52,443,EE,IPv6 network for hosting services
 176.112.152.134,443,EE,Astrec Data OU
-176.97.74.41,8443,EE,3NT Solutions LLP
 176.97.74.41,2053,EE,3NT Solutions LLP
+176.97.74.41,8443,EE,3NT Solutions LLP
 185.114.116.54,443,EE,Aktsiaselts WaveCom
 185.123.53.176,443,EE,BlueVPS OU
 185.223.170.132,443,EE,Brainoza OU
