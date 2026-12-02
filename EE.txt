@@ -3,18 +3,18 @@
 138.124.4.38,443,EE,Baykov Ilya Sergeevich
 138.124.4.70,443,EE,Baykov Ilya Sergeevich
 150.241.101.194,443,EE,Cloudflare London LLC
+150.241.74.1,443,EE,SERVHOST GROUP LTD
 154.59.225.158,443,EE,HexCore cloud sro
 159.253.20.80,8443,EE,IPv6 network for hosting services
 159.253.21.151,8443,EE,IPv6 network for hosting services
 159.253.21.82,443,EE,IPv6 network for hosting services
 159.253.23.52,443,EE,IPv6 network for hosting services
 176.112.152.134,443,EE,Astrec Data OU
-176.97.74.41,2053,EE,3NT Solutions LLP
 176.97.74.41,8443,EE,3NT Solutions LLP
+176.97.74.41,2053,EE,3NT Solutions LLP
 185.114.116.54,443,EE,Aktsiaselts WaveCom
 185.123.53.176,443,EE,BlueVPS OU
 185.223.170.132,443,EE,Brainoza OU
-185.225.205.211,443,EE,Brainoza OU
 185.225.205.98,443,EE,Brainoza OU
 185.23.236.202,443,EE,HexCore cloud sro
 185.255.178.131,443,EE,Baykov Ilya Sergeevich
@@ -27,9 +27,8 @@
 185.4.72.110,8443,EE,IPv6 network for hosting services
 185.4.72.18,2083,EE,IPv6 network for hosting services
 188.119.112.148,443,EE,HexCore cloud sro
-188.214.37.137,8443,EE,EDIS IPv6 Infrastructure in Estonia
 188.214.37.137,443,EE,EDIS IPv6 Infrastructure in Estonia
-209.131.70.109,443,EE,HexCore cloud sro
+188.214.37.137,8443,EE,EDIS IPv6 Infrastructure in Estonia
 209.131.70.198,8443,EE,HexCore cloud sro
 209.131.70.51,443,EE,HexCore cloud sro
 209.131.70.96,8443,EE,HexCore cloud sro
@@ -43,6 +42,7 @@
 38.180.10.97,443,EE,3NT SOLUTIONS LLP
 38.180.216.120,443,EE,3NT SOLUTIONS LLP
 38.180.230.178,443,EE,3NT SOLUTIONS LLP
+38.180.248.108,443,EE,Wavecom Infrastructure
 45.12.28.129,443,EE,Brainoza OU
 45.12.28.202,443,EE,Brainoza OU
 45.12.28.95,443,EE,Brainoza OU
@@ -62,13 +62,14 @@
 5.101.118.60,8443,EE,IPv6 network for hosting services
 5.101.122.59,443,EE,IPv6 network for hosting services
 5.101.126.33,8443,EE,IPv6 network for hosting services
-5.101.180.125,2053,EE,Network for hosting services
 5.101.180.125,8443,EE,Network for hosting services
+5.101.180.125,2053,EE,Network for hosting services
 5.181.202.134,443,EE,Brainoza OU
+5.181.202.60,443,EE,Brainoza OU
 5.181.202.75,443,EE,Brainoza OU
-5.189.254.168,443,EE,Brainoza OU
 5.189.254.168,2053,EE,Brainoza OU
 5.189.254.168,8443,EE,Brainoza OU
+5.189.254.168,443,EE,Brainoza OU
 5.189.254.185,443,EE,Brainoza OU
 5.42.221.131,443,EE,HostWorld OU
 5.42.221.16,443,EE,HostWorld OU
