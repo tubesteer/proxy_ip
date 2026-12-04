@@ -16,7 +16,6 @@
 212.192.23.91,443,LT,Baxet Group Inc
 212.24.104.79,8443,LT,UAB Interneto vizija
 212.24.104.79,2053,LT,UAB Interneto vizija
-213.189.221.242,8443,LT,Baxet Group Inc
 213.252.246.17,8443,LT,SolusVM priskirti adresai
 5.199.162.130,443,LT,UAB Cherry Servers
 5.199.173.195,443,LT,UAB Cherry Servers
@@ -24,7 +23,6 @@
 80.208.227.162,443,LT,UAB Interneto vizija
 80.209.231.51,443,LT,UAB Interneto vizija
 80.209.237.38,2053,LT,UAB Interneto vizija
-84.32.149.60,443,LT,Private Customer
 84.32.97.162,443,LT,Private Customer
 85.206.161.198,443,LT,Pirma alokacija
 85.206.161.200,443,LT,Pirma alokacija
@@ -36,5 +34,4 @@
 89.40.15.168,443,LT,UAB Interneto vizija
 93.115.25.111,443,LT,UAB Cherry Servers
 94.176.234.61,443,LT,UAB Interneto vizija
-94.176.237.240,443,LT,UAB Interneto vizija
 94.176.239.98,2083,LT,UAB Interneto vizija
