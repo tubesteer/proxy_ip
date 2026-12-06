@@ -1,2 +1,2 @@
-185.135.231.175,8443,IR,Mobin Net Communication Company Private Joint Stock
+185.135.231.175,8443,IR,Leased IPv4 Blocks
 37.152.179.221,8443,IR,Noyan Abr Arvan Co  Private Joint Stock
