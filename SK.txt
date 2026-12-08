@@ -1,3 +1,2 @@
 195.146.2.43,8443,SK,Lertas network
 45.151.70.148,8443,SK,Digital City FZE
-91.242.163.143,443,SK,PE Denis Podolskii
