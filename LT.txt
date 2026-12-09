@@ -29,6 +29,7 @@
 85.206.161.209,443,LT,Pirma alokacija
 85.209.231.43,443,LT,Space Hosting
 89.116.23.145,8443,LT,Hostinger Operations UAB
+89.125.248.243,443,LT,Baxet Group Inc
 89.40.15.168,443,LT,UAB Interneto vizija
 93.115.25.111,443,LT,UAB Cherry Servers
 94.176.234.61,443,LT,UAB Interneto vizija
