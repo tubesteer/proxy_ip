@@ -1,10 +1,10 @@
 101.33.80.58,8443,KR,ACEVILLE PTELTD
+123.111.169.70,8443,KR,SK Broadband Co Ltd
 123.111.169.70,2087,KR,SK Broadband Co Ltd
-123.111.169.70,2053,KR,SK Broadband Co Ltd
+123.111.169.70,443,KR,SK Broadband Co Ltd
 123.111.169.70,2083,KR,SK Broadband Co Ltd
 123.111.169.70,2096,KR,SK Broadband Co Ltd
-123.111.169.70,8443,KR,SK Broadband Co Ltd
-123.111.169.70,443,KR,SK Broadband Co Ltd
+123.111.169.70,2053,KR,SK Broadband Co Ltd
 130.94.29.155,443,KR,LIGHT NODE LIMITED
 131.186.16.166,443,KR,Oracle Public Cloud
 131.186.24.124,587,KR,Oracle Public Cloud
@@ -13,7 +13,6 @@
 132.145.84.148,39567,KR,Oracle Public Cloud
 132.226.21.116,6056,KR,Oracle Public Cloud
 140.238.15.158,443,KR,Cloudflare London LLC
-140.238.5.75,13644,KR,Oracle Public Cloud
 140.238.5.86,443,KR,Oracle Public Cloud
 140.245.65.122,443,KR,Oracle Corporation
 140.245.70.145,443,KR,Oracle Corporation
@@ -28,7 +27,6 @@
 146.56.188.74,443,KR,Oracle Corporation  Global software solutions  California  USA
 146.56.99.22,20443,KR,Oracle Corporation  Global software solutions  California  USA
 152.67.199.150,443,KR,Oracle Corporation
-152.67.210.234,443,KR,Oracle Public Cloud
 152.67.211.114,58337,KR,Oracle Public Cloud
 152.69.229.175,22558,KR,Oracle Corporation
 152.70.237.30,8443,KR,Oracle Corporation
@@ -38,15 +36,18 @@
 158.247.253.111,2087,KR,The Constant Company LLC
 158.247.253.111,8443,KR,The Constant Company LLC
 161.118.153.136,443,KR,Cloudflare London LLC
+168.107.0.210,443,KR,Oracle Corporation
 168.107.36.135,443,KR,Oracle Corporation
 168.107.36.254,443,KR,Oracle Corporation
 193.122.115.184,443,KR,Oracle Corporation
 193.122.119.241,443,KR,Oracle Public Cloud
 193.122.96.190,443,KR,Oracle Corporation
+217.142.138.61,37914,KR,Oracle Svenska AB
 43.133.227.40,443,KR,ACEVILLE PTELTD
 43.133.232.228,8443,KR,ACEVILLE PTELTD
 43.133.251.155,443,KR,ACEVILLE PTELTD
 43.155.208.254,443,KR,ACEVILLE PTELTD
+43.155.221.27,8443,KR,Cloudflare London LLC
 43.164.132.109,443,KR,ACEVILLE PTELTD
 47.80.57.116,443,KR,Alibaba Cloud LLC
 52.79.129.94,443,KR,Amazoncom Inc
