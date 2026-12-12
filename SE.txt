@@ -9,8 +9,8 @@
 130.49.178.164,8443,SE,Baykov Ilya Sergeevich
 138.124.86.149,8443,SE,Assigned to ORGHIP1RIPE
 141.98.161.36,443,SE,Baykov Ilya Sergeevich
-148.253.211.16,443,SE,SEBEK sp z oo
 148.253.211.16,8443,SE,SEBEK sp z oo
+148.253.211.16,443,SE,SEBEK sp z oo
 148.253.211.236,2053,SE,SEBEK sp z oo
 148.253.211.236,2083,SE,SEBEK sp z oo
 153.92.126.18,443,SE,Prinode AB
@@ -35,8 +35,6 @@
 193.68.89.220,443,SE,Versija SIA
 193.68.89.220,8443,SE,Versija SIA
 194.87.30.25,8443,SE,Baxet Group Inc
-196.196.5.26,443,SE,CDN
-196.196.5.28,443,SE,CDN
 202.181.177.116,443,SE,Privex Sweden General Customers
 206.168.213.106,443,SE,Hostup AB
 206.168.215.172,443,SE,DFDB LLC
@@ -57,13 +55,10 @@
 45.82.80.96,443,SE,Internetport Sweden AB
 45.9.18.119,443,SE,Baykov Ilya Sergeevich
 46.246.97.51,8443,SE,BlueVPS OU Url httpswwwbluevpscom
-46.249.103.176,443,SE,Deployish Limited
-46.249.103.176,2083,SE,Deployish Limited
 5.175.236.36,443,SE,Switzerland infrastructure
 5.175.236.53,443,SE,Switzerland infrastructure
 5.175.236.54,443,SE,Switzerland infrastructure
 5.175.236.58,443,SE,Switzerland infrastructure
-5.178.109.14,443,SE,Baykov Ilya Sergeevich
 51.20.160.11,443,SE,A100 ROW Inc
 51.20.202.203,443,SE,A100 ROW Inc
 62.182.192.194,443,SE,SIA VEESP
@@ -80,8 +75,8 @@
 70.34.204.111,8443,SE,Vultr Sweden
 70.34.214.142,8443,SE,Vultr Sweden
 70.34.214.205,443,SE,Vultr Sweden
-70.34.216.64,2053,SE,The Constant Company LLC
 70.34.216.64,2083,SE,The Constant Company LLC
+70.34.216.64,2053,SE,The Constant Company LLC
 77.221.137.230,443,SE,AEZA GROUP LLC
 77.221.139.39,443,SE,AEZA GROUP LLC
 79.72.19.53,2083,SE,Oracle Svenska AB
