@@ -49,7 +49,7 @@
 216.128.183.58,443,CA,The Constant Company LLC
 24.109.36.190,8443,CA,Shaw Communications
 24.141.96.92,8443,CA,Cogeco Cable Canada Inc
-24.78.21.213,443,CA,Shaw Communications
+24.150.16.183,8443,CA,Cogeco Connexion Inc
 24.84.0.55,443,CA,Shaw Communications
 24.84.0.55,8443,CA,Shaw Communications
 24.86.138.211,443,CA,Shaw Communications
