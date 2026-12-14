@@ -41,7 +41,6 @@
 45.12.28.202,443,EE,Brainoza OU
 45.12.28.95,443,EE,Brainoza OU
 46.22.211.155,8443,EE,Aktsiaselts WaveCom
-46.36.216.195,443,EE,IPv6 network for hosting services
 46.36.217.202,443,EE,IPv6 network for hosting services
 46.36.219.229,8443,EE,IPv6 network for hosting services
 5.101.114.177,443,EE,IPv6 network for hosting services
@@ -60,8 +59,8 @@
 5.181.202.134,443,EE,Brainoza OU
 5.181.202.75,443,EE,Brainoza OU
 5.189.254.168,443,EE,Brainoza OU
-5.189.254.168,2053,EE,Brainoza OU
 5.189.254.168,8443,EE,Brainoza OU
+5.189.254.168,2053,EE,Brainoza OU
 5.189.254.185,443,EE,Brainoza OU
 5.42.221.131,443,EE,HostWorld OU
 5.42.221.16,443,EE,HostWorld OU
