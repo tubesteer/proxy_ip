@@ -1,5 +1,7 @@
 103.194.42.152,443,JP,Starry Network
+103.201.130.98,443,JP,xTom Japan Corporation
 103.201.131.215,443,JP,xTom Limited
+103.27.186.39,443,JP,Haixing Cloud
 103.27.187.254,443,JP,Starry Network
 103.47.186.75,443,JP,Hostsymbol Pte Ltd
 103.53.81.197,443,JP,Hostsymbol Pte Ltd
@@ -28,28 +30,16 @@
 13.231.172.130,443,JP,Amazoncom Inc
 13.231.221.179,443,JP,Amazoncom Inc
 131.143.214.44,8443,JP,DDPS Networks LLC
-131.186.32.99,8443,JP,Oracle Corporation
-131.186.35.161,8443,JP,Oracle Corporation
-131.186.58.223,8443,JP,Oracle Corporation
 131.186.63.89,11655,JP,Oracle Public Cloud
-132.145.116.32,8443,JP,Oracle Corporation
-132.145.118.177,8443,JP,Oracle Corporation
 132.226.10.72,2083,JP,Oracle Corporation
-132.226.14.144,8443,JP,Oracle Corporation
-132.226.8.35,8443,JP,Oracle Corporation
 132.243.30.210,443,JP,FIRST SERVER SOCIEDAD LIMITADA
 133.117.72.192,443,JP,GMO Internet Inc
 133.117.72.96,443,JP,GMO Internet Inc
 133.18.105.95,443,JP,KAGOYA JAPAN Inc
-138.2.11.127,8443,JP,Oracle Corporation
-138.2.11.185,8443,JP,Oracle Corporation
 138.2.18.82,8880,JP,Oracle Corporation
-138.2.21.171,8443,JP,Oracle Corporation
 138.2.21.53,443,JP,Oracle Corporation
-138.2.30.118,8443,JP,Oracle Corporation
 138.2.31.37,443,JP,Oracle Corporation
 138.2.32.76,15821,JP,Oracle Corporation
-138.2.41.26,443,JP,Oracle Corporation
 138.2.41.8,443,JP,Oracle Corporation
 138.2.44.32,443,JP,Oracle Corporation
 138.2.48.109,26412,JP,Oracle Corporation
@@ -57,9 +47,6 @@
 138.2.52.152,443,JP,Oracle Corporation
 138.2.52.92,443,JP,Oracle Corporation
 138.2.59.96,10129,JP,Oracle Corporation
-138.2.6.123,8443,JP,Oracle Corporation
-138.3.214.112,8443,JP,Oracle Corporation
-138.3.217.198,8443,JP,Oracle Corporation
 139.162.102.152,7002,JP,Akamai Connected Cloud  Linode
 139.162.70.21,443,JP,Akamai Connected Cloud  Linode
 139.180.202.209,443,JP,The Constant Company LLC
@@ -139,12 +126,11 @@
 163.44.97.217,443,JP,GMO Internet Inc
 164.70.117.150,8443,JP,Server Hosting Service  NTTPCCommunicationsInc
 166.88.100.98,443,JP,Evoxtcom
-167.148.6.161,2083,JP,HostHatch Tokyo
 167.148.6.161,2087,JP,HostHatch Tokyo
+167.148.6.161,2083,JP,HostHatch Tokyo
 167.179.106.168,443,JP,The Constant Company LLC
 167.179.117.9,443,JP,The Constant Company LLC
 167.179.119.229,443,JP,Vultr Holdings LLC
-167.179.75.237,443,JP,TYOVULTRCUST
 167.179.77.74,443,JP,The Constant Company LLC
 167.179.86.6,8443,JP,Vultr Holdings LLC
 167.179.90.164,443,JP,The Constant Company LLC
@@ -168,6 +154,7 @@
 172.237.6.18,443,JP,Linode
 172.237.6.212,443,JP,Linode
 172.238.19.67,443,JP,Linode
+172.238.29.97,443,JP,Linode
 175.41.232.194,443,JP,Amazoncom Inc
 177.2.187.28,443,JP,Cloudflare London LLC
 178.239.117.198,443,JP,ShouyuResearchNetworkLUX
@@ -217,7 +204,6 @@
 35.78.169.69,443,JP,Amazoncom Inc
 35.78.243.103,443,JP,Amazoncom Inc
 43.165.180.254,443,JP,Cloudflare London LLC
-43.167.224.16,443,JP,ACEVILLE PTELTD
 43.170.8.95,443,JP,6 COLLYER QUAY
 45.11.1.4,443,JP,Datacamp Limited
 45.142.127.210,443,JP,xTom Japan Corporation
@@ -286,8 +272,8 @@
 64.176.35.237,443,JP,The Constant Company LLC
 64.176.36.17,443,JP,The Constant Company LLC
 64.176.44.23,443,JP,The Constant Company LLC
-64.176.53.200,443,JP,The Constant Company LLC
 64.176.53.200,8443,JP,The Constant Company LLC
+64.176.53.200,443,JP,The Constant Company LLC
 64.176.54.186,443,JP,The Constant Company LLC
 64.176.60.226,443,JP,The Constant Company LLC
 66.245.216.41,443,JP,The Constant Company LLC
