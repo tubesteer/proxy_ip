@@ -8,8 +8,8 @@
 159.253.21.151,8443,EE,IPv6 network for hosting services
 159.253.21.82,443,EE,IPv6 network for hosting services
 176.112.152.134,443,EE,Astrec Data OU
-176.97.74.41,2053,EE,3NT Solutions LLP
 176.97.74.41,8443,EE,3NT Solutions LLP
+176.97.74.41,2053,EE,3NT Solutions LLP
 185.114.116.54,443,EE,Aktsiaselts WaveCom
 185.123.53.176,443,EE,BlueVPS OU
 185.223.170.132,443,EE,Brainoza OU
@@ -58,6 +58,7 @@
 5.101.180.125,8443,EE,Network for hosting services
 5.101.180.125,2053,EE,Network for hosting services
 5.181.202.134,443,EE,Brainoza OU
+5.181.202.60,443,EE,Brainoza OU
 5.181.202.75,443,EE,Brainoza OU
 5.189.254.168,8443,EE,Brainoza OU
 5.189.254.168,2053,EE,Brainoza OU
@@ -72,7 +73,6 @@
 5.45.127.148,8443,EE,IPv6 network for hosting services
 5.45.127.87,8443,EE,IPv6 network for hosting services
 80.79.123.100,443,EE,Aktsiaselts WaveCom
-89.150.40.228,443,EE,HZ Hosting Ltd
 89.169.15.253,443,EE,Baykov Ilya Sergeevich
 94.126.224.146,443,EE,HZ Hosting Ltd
 94.126.224.238,443,EE,HZ Hosting Ltd
