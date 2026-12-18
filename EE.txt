@@ -55,8 +55,8 @@
 5.101.118.60,8443,EE,IPv6 network for hosting services
 5.101.122.59,443,EE,IPv6 network for hosting services
 5.101.126.33,8443,EE,IPv6 network for hosting services
-5.101.180.125,8443,EE,Network for hosting services
 5.101.180.125,2053,EE,Network for hosting services
+5.101.180.125,8443,EE,Network for hosting services
 5.181.202.134,443,EE,Brainoza OU
 5.181.202.60,443,EE,Brainoza OU
 5.181.202.75,443,EE,Brainoza OU
@@ -73,6 +73,7 @@
 5.45.127.148,8443,EE,IPv6 network for hosting services
 5.45.127.87,8443,EE,IPv6 network for hosting services
 80.79.123.100,443,EE,Aktsiaselts WaveCom
+89.150.40.228,443,EE,HZ Hosting Ltd
 89.169.15.253,443,EE,Baykov Ilya Sergeevich
 94.126.224.146,443,EE,HZ Hosting Ltd
 94.126.224.238,443,EE,HZ Hosting Ltd
