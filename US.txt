@@ -37,7 +37,7 @@
 104.168.202.51,443,US,HostPapa
 104.168.24.34,443,US,HostPapa
 104.168.56.73,443,US,HostPapa
-104.168.87.155,3306,US,RackNerd LLC
+104.168.87.155,3306,US,Hurricane Electric LLC
 104.168.87.155,5432,US,Hurricane Electric LLC
 104.168.87.186,443,US,RackNerd LLC
 104.168.88.47,8443,US,RackNerd LLC
@@ -50,4 +50,3 @@
 104.238.140.120,443,US,Vultr Holdings LLC
 104.238.152.102,2053,US,The Constant Company LLC
 107.189.2.206,8443,US,FranTech Solutions
-87.239.135.188,8443,US,Raul Ghita trading as Ghita Telekom
