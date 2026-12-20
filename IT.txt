@@ -3,8 +3,8 @@
 158.180.231.216,443,IT,Oracle Corporation
 172.238.238.203,2053,IT,Linode
 185.47.172.172,8443,IT,OMC COMPUTERS  COMMUNICATIONS LTD
-194.87.47.165,443,IT,Baxet Group Inc
 194.87.47.165,8443,IT,Baxet Group Inc
+194.87.47.165,443,IT,Baxet Group Inc
 194.87.47.9,443,IT,Baxet Group Inc
 194.87.47.9,2053,IT,Baxet Group Inc
 195.231.38.220,443,IT,Aruba SpA  Cloud Services IT3
@@ -14,7 +14,6 @@
 4.232.64.201,443,IT,Microsoft Corporation
 45.144.172.33,443,IT,Baxet Group Inc
 45.147.250.39,443,IT,Kamatera Inc
-57.131.32.25,2053,IT,OVH Srl
 72.146.234.10,443,IT,Microsoft Corporation
 80.211.134.75,443,IT,Aruba SpA
 80.211.24.32,443,IT,Aruba SpA

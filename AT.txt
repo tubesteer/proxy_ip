@@ -5,6 +5,7 @@
 151.236.8.98,443,AT,EDIS IPv6 Infrastructure in Austria
 152.53.1.57,443,AT,netcup GmbH
 152.53.102.19,443,AT,netcup GmbH
+152.53.110.2,443,AT,netcup GmbH
 152.53.111.168,443,AT,netcup GmbH
 152.53.44.126,443,AT,netcup GmbH
 152.53.45.247,443,AT,netcup GmbH
@@ -19,7 +20,7 @@
 159.195.249.188,443,AT,netcup GmbH
 159.195.251.249,443,AT,netcup GmbH
 185.175.58.196,443,AT,HostHatch LLC
-185.75.241.170,443,AT,Hosteroid  Vienna
+185.75.241.170,443,AT,Cloudflare London LLC
 193.219.97.183,443,AT,Alwyzon a trading name of Hohl IT eU
 193.219.97.198,443,AT,Alwyzon a trading name of Hohl IT eU
 193.219.97.198,8443,AT,Alwyzon a trading name of Hohl IT eU

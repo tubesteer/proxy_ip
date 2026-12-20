@@ -7,6 +7,7 @@
 139.84.222.158,443,IN,The Constant Company LLC
 140.238.225.218,80,IN,Oracle Public Cloud
 140.238.243.203,443,IN,Oracle Corporation
+143.110.178.130,443,IN,GCore Labs Customer assignment
 152.70.76.104,46000,IN,Oracle Corporation
 157.20.27.130,8443,IN,MANNDESHI GURU NET PRIVATE LIMITED
 159.65.159.31,443,IN,DigitalOcean LLC
