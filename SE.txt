@@ -10,8 +10,8 @@
 141.98.161.36,443,SE,Baykov Ilya Sergeevich
 148.253.211.16,8443,SE,SEBEK sp z oo
 148.253.211.16,443,SE,SEBEK sp z oo
-148.253.211.236,2083,SE,SEBEK sp z oo
 148.253.211.236,2053,SE,SEBEK sp z oo
+148.253.211.236,2083,SE,SEBEK sp z oo
 153.92.126.18,443,SE,Prinode AB
 158.179.206.143,443,SE,oracle
 16.170.253.163,443,SE,Amazon Data Services Sweden
@@ -30,8 +30,8 @@
 185.58.115.45,443,SE,Baykov Ilya Sergeevich
 188.126.76.51,8443,SE,ISPIRIA Networks Ltd
 188.93.140.230,443,SE,Prinode AB
-193.68.89.220,443,SE,Versija SIA
 193.68.89.220,8443,SE,Versija SIA
+193.68.89.220,443,SE,Versija SIA
 194.87.30.25,8443,SE,Baxet Group Inc
 202.181.177.116,443,SE,Privex Sweden General Customers
 206.168.213.106,443,SE,Hostup AB
@@ -53,7 +53,6 @@
 46.246.97.51,8443,SE,BlueVPS OU Url httpswwwbluevpscom
 46.249.103.176,443,SE,Deployish Limited
 46.249.103.176,2083,SE,Deployish Limited
-46.249.103.50,443,SE,Deployish Limited
 5.175.236.36,443,SE,Switzerland infrastructure
 5.175.236.53,443,SE,Switzerland infrastructure
 5.175.236.54,443,SE,Switzerland infrastructure
@@ -85,7 +84,6 @@
 83.147.254.115,443,SE,AEZA GROUP LLC
 83.219.250.104,8090,SE,Baykov Ilya Sergeevich
 84.22.148.95,443,SE,AEZA GROUP LLC
-84.32.154.0,443,SE,STO lab
 84.32.217.120,8443,SE,Private Customer
 88.216.60.108,8443,SE,Private Customer
 88.216.60.68,8443,SE,Private Customer
