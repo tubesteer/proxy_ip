@@ -30,15 +30,18 @@
 185.58.115.45,443,SE,Baykov Ilya Sergeevich
 188.126.76.51,8443,SE,ISPIRIA Networks Ltd
 188.93.140.230,443,SE,Prinode AB
-193.68.89.220,8443,SE,Versija SIA
 193.68.89.220,443,SE,Versija SIA
+193.68.89.220,8443,SE,Versija SIA
 194.87.30.25,8443,SE,Baxet Group Inc
+196.196.5.26,443,SE,CDN
+196.196.5.28,443,SE,CDN
 202.181.177.116,443,SE,Privex Sweden General Customers
 206.168.213.106,443,SE,Hostup AB
 206.168.215.172,443,SE,DFDB LLC
 212.147.224.250,443,SE,UpCloud Cloud Servers
 213.21.252.238,443,SE,AEZA GROUP LLC
 31.192.244.235,443,SE,Baxet Group Inc
+31.220.15.39,2083,SE,HostHatch LLC
 37.203.209.18,8443,SE,Angelnet Limited
 37.203.209.26,443,SE,Angelnet Limited
 37.203.209.42,443,SE,ggyynl
@@ -50,9 +53,9 @@
 45.155.250.111,2083,SE,servingacom  Sweden
 45.82.80.96,443,SE,Internetport Sweden AB
 45.9.18.119,443,SE,Baykov Ilya Sergeevich
-46.246.97.51,8443,SE,BlueVPS OU Url httpswwwbluevpscom
-46.249.103.176,443,SE,Deployish Limited
+46.246.97.51,8443,SE,BlueVPS OU
 46.249.103.176,2083,SE,Deployish Limited
+46.249.103.176,443,SE,Deployish Limited
 5.175.236.36,443,SE,Switzerland infrastructure
 5.175.236.53,443,SE,Switzerland infrastructure
 5.175.236.54,443,SE,Switzerland infrastructure
@@ -73,8 +76,8 @@
 70.34.204.111,8443,SE,Vultr Sweden
 70.34.214.142,8443,SE,Vultr Sweden
 70.34.214.205,443,SE,Vultr Sweden
-70.34.216.64,2083,SE,The Constant Company LLC
 70.34.216.64,2053,SE,The Constant Company LLC
+70.34.216.64,2083,SE,The Constant Company LLC
 77.221.137.230,443,SE,AEZA GROUP LLC
 77.221.139.39,443,SE,AEZA GROUP LLC
 79.72.19.53,2083,SE,Oracle Svenska AB
