@@ -1,13 +1,13 @@
-103.228.171.5,8443,DE,wwwfornexcom Fornex Hosting SL
 103.228.171.5,2053,DE,wwwfornexcom Fornex Hosting SL
+103.228.171.5,8443,DE,wwwfornexcom Fornex Hosting SL
 103.241.51.153,2053,DE,IPProjects GmbH  Co KG
 104.105.9.100,443,DE,Linode
 104.152.49.87,443,DE,AlphaVPS LLC
 104.194.156.84,443,DE,RouterHosting LLC
-104.194.158.111,443,DE,RouterHosting LLC
 104.194.159.48,443,DE,RouterHosting LLC
 104.207.130.92,443,DE,Vultr Holdings LLC
 104.238.177.144,443,DE,The Constant Company LLC
+104.248.242.82,443,DE,DigitalOcean LLC
 104.248.35.74,443,DE,DigitalOcean LLC
 107.161.154.182,2053,DE,SEBEK sp z oo
 107.161.154.182,8443,DE,SEBEK sp z oo
