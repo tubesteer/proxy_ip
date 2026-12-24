@@ -1,6 +1,6 @@
 109.120.134.216,443,SE,AEZA GROUP LLC
-129.151.198.3,8443,SE,Oracle Corporation
 129.151.198.3,2053,SE,Oracle Corporation
+129.151.198.3,8443,SE,Oracle Corporation
 13.140.10.23,443,SE,SIA VEESP
 13.140.10.28,2087,SE,SIA VEESP
 13.140.9.56,443,SE,SIA VEESP
@@ -8,10 +8,10 @@
 130.49.178.164,8443,SE,Baykov Ilya Sergeevich
 138.124.86.149,8443,SE,Assigned to ORGHIP1RIPE
 141.98.161.36,443,SE,Baykov Ilya Sergeevich
-148.253.211.16,8443,SE,SEBEK sp z oo
 148.253.211.16,443,SE,SEBEK sp z oo
-148.253.211.236,2083,SE,SEBEK sp z oo
+148.253.211.16,8443,SE,SEBEK sp z oo
 148.253.211.236,2053,SE,SEBEK sp z oo
+148.253.211.236,2083,SE,SEBEK sp z oo
 153.92.126.18,443,SE,Prinode AB
 158.179.206.143,443,SE,oracle
 16.170.253.163,443,SE,Amazon Data Services Sweden
@@ -44,12 +44,9 @@
 37.203.209.42,443,SE,ggyynl
 41.216.182.98,443,SE,FORTIS Hosting services
 45.142.140.132,443,SE,Materialism srl
-45.142.140.55,443,SE,Materialism srl
-45.155.250.111,2083,SE,servingacom  Sweden
 45.82.80.96,443,SE,Internetport Sweden AB
 45.9.18.119,443,SE,Baykov Ilya Sergeevich
-46.246.97.51,8443,SE,BlueVPS OU Url httpswwwbluevpscom
-46.249.103.176,2083,SE,Deployish Limited
+46.246.97.51,8443,SE,BlueVPS OU
 46.249.103.176,443,SE,Deployish Limited
 5.175.236.36,443,SE,Switzerland infrastructure
 5.175.236.53,443,SE,Switzerland infrastructure
@@ -68,8 +65,8 @@
 70.34.204.111,8443,SE,Vultr Sweden
 70.34.214.142,8443,SE,Vultr Sweden
 70.34.214.205,443,SE,Vultr Sweden
-70.34.216.64,2053,SE,The Constant Company LLC
 70.34.216.64,2083,SE,The Constant Company LLC
+70.34.216.64,2053,SE,The Constant Company LLC
 77.221.137.230,443,SE,AEZA GROUP LLC
 77.221.139.39,443,SE,AEZA GROUP LLC
 79.72.19.53,2083,SE,Oracle Svenska AB
