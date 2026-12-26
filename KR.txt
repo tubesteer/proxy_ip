@@ -1,11 +1,11 @@
 101.33.68.172,443,KR,ACEVILLE PTELTD
 101.33.80.58,8443,KR,ACEVILLE PTELTD
-123.111.169.70,8443,KR,SK Broadband Co Ltd
-123.111.169.70,2096,KR,SK Broadband Co Ltd
 123.111.169.70,2083,KR,SK Broadband Co Ltd
 123.111.169.70,443,KR,SK Broadband Co Ltd
 123.111.169.70,2087,KR,SK Broadband Co Ltd
 123.111.169.70,2053,KR,SK Broadband Co Ltd
+123.111.169.70,8443,KR,SK Broadband Co Ltd
+123.111.169.70,2096,KR,SK Broadband Co Ltd
 130.94.29.155,443,KR,LIGHT NODE LIMITED
 131.186.16.166,443,KR,Oracle Public Cloud
 131.186.24.124,587,KR,Oracle Public Cloud
@@ -25,6 +25,7 @@
 146.56.159.35,443,KR,Oracle Corporation
 146.56.180.103,443,KR,Oracle Corporation  Global software solutions  California  USA
 146.56.187.1,8443,KR,Oracle Corporation
+146.56.45.96,443,KR,Oracle Corporation
 146.56.99.22,20443,KR,Oracle Corporation  Global software solutions  California  USA
 152.67.199.150,443,KR,Oracle Corporation
 152.67.211.114,58337,KR,Oracle Public Cloud
@@ -41,6 +42,8 @@
 193.122.115.184,443,KR,Oracle Corporation
 193.122.119.241,443,KR,Oracle Public Cloud
 193.122.96.190,443,KR,Oracle Corporation
+217.142.138.61,37914,KR,Oracle Svenska AB
+3.38.190.222,443,KR,Amazoncom Inc
 43.131.242.223,443,KR,6 COLLYER QUAY
 43.133.227.40,443,KR,ACEVILLE PTELTD
 43.133.232.228,8443,KR,ACEVILLE PTELTD
@@ -54,4 +57,3 @@
 64.110.70.64,443,KR,Oracle Corporation
 64.110.79.66,8443,KR,Oracle Corporation
 64.110.82.71,443,KR,Oracle Corporation
-64.176.230.50,443,KR,The Constant Company LLC

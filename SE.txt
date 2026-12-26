@@ -10,8 +10,8 @@
 141.98.161.36,443,SE,Baykov Ilya Sergeevich
 148.253.211.16,8443,SE,SEBEK sp z oo
 148.253.211.16,443,SE,SEBEK sp z oo
-148.253.211.236,2083,SE,SEBEK sp z oo
 148.253.211.236,2053,SE,SEBEK sp z oo
+148.253.211.236,2083,SE,SEBEK sp z oo
 153.92.126.18,443,SE,Prinode AB
 158.179.206.143,443,SE,oracle
 16.170.253.163,443,SE,Amazon Data Services Sweden
@@ -24,17 +24,14 @@
 176.126.84.104,8443,SE,Prinode AB
 185.130.46.91,443,SE,Privex Sweden General Customers
 185.159.75.65,443,SE,OMC COMPUTERS  COMMUNICATIONS LTD
-185.186.78.15,443,SE,oneprovidercom  Stockholm Infrastructure
 185.193.126.248,443,SE,Materialism srl
 185.21.11.91,443,SE,wwwfornexcom Fornex Hosting SL
 185.58.115.45,443,SE,Baykov Ilya Sergeevich
 188.126.76.51,8443,SE,ISPIRIA Networks Ltd
 188.93.140.230,443,SE,Prinode AB
-193.68.89.220,443,SE,Versija SIA
 193.68.89.220,8443,SE,Versija SIA
+193.68.89.220,443,SE,Versija SIA
 194.87.30.25,8443,SE,Baxet Group Inc
-196.196.5.26,443,SE,CDN
-196.196.5.28,443,SE,CDN
 202.181.177.116,443,SE,Privex Sweden General Customers
 206.168.213.106,443,SE,Hostup AB
 206.168.215.172,443,SE,DFDB LLC
@@ -49,9 +46,8 @@
 45.82.80.96,443,SE,Internetport Sweden AB
 45.9.18.119,443,SE,Baykov Ilya Sergeevich
 46.246.97.51,8443,SE,BlueVPS OU
-46.249.103.176,443,SE,Deployish Limited
 46.249.103.176,2083,SE,Deployish Limited
-5.175.236.36,443,SE,Switzerland infrastructure
+46.249.103.176,443,SE,Deployish Limited
 5.175.236.53,443,SE,Switzerland infrastructure
 5.175.236.58,443,SE,Switzerland infrastructure
 51.20.160.11,443,SE,A100 ROW Inc
@@ -78,6 +74,7 @@
 80.78.24.239,2053,SE,Materialism srl
 80.78.24.248,2053,SE,Materialism srl
 83.147.254.115,443,SE,AEZA GROUP LLC
+83.147.254.63,443,SE,AEZA GROUP LLC
 83.219.250.104,8090,SE,Baykov Ilya Sergeevich
 84.22.148.95,443,SE,AEZA GROUP LLC
 84.32.217.120,8443,SE,Private Customer
