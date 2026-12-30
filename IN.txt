@@ -29,6 +29,7 @@
 192.46.211.6,443,IN,Akamai Connected Cloud  Linode
 20.219.46.208,8443,IN,Microsoft Corporation
 20.235.220.189,443,IN,Microsoft Corporation
+202.83.24.75,443,IN,Broad Band Internet Service Provider India
 216.10.243.159,443,IN,PDR Solutions FZC
 219.65.73.81,443,IN,Reliance Jio Infocomm Limited
 35.154.184.88,443,IN,Amazoncom Inc
@@ -36,11 +37,12 @@
 5.253.29.83,443,IN,BEAFORT LIMITED
 5.253.30.171,8443,IN,BEAFORT LIMITED
 5.253.30.228,443,IN,BEAFORT LIMITED
-65.2.215.47,443,IN,Amazoncom Inc
 65.2.215.47,8443,IN,Amazoncom Inc
+65.2.215.47,443,IN,Amazoncom Inc
 65.20.80.121,443,IN,The Constant Company LLC
 65.20.80.227,443,IN,The Constant Company LLC
 65.20.87.219,443,IN,The Constant Company LLC
 68.233.107.29,443,IN,Oracle Corporation
+72.60.223.48,8443,IN,HOSTINGER IN
 94.136.185.7,8443,IN,Contabo Asia Private Limited
 98.70.26.236,443,IN,Microsoft Corporation
