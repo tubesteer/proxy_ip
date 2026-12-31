@@ -1,15 +1,13 @@
 114.129.9.132,8443,EE,3NT Solutions LLP
 13.143.182.82,443,EE,SERVHOST GROUP LTD
 138.124.4.38,443,EE,Baykov Ilya Sergeevich
-138.124.4.70,443,EE,Baykov Ilya Sergeevich
 150.241.101.194,443,EE,SERVHOST GROUP LTD
-150.241.74.1,443,EE,SERVHOST GROUP LTD
 154.59.225.158,443,EE,HexCore cloud sro
 159.253.21.151,8443,EE,IPv6 network for hosting services
 159.253.21.82,443,EE,IPv6 network for hosting services
 176.112.152.134,443,EE,Astrec Data OU
-176.97.74.41,8443,EE,3NT Solutions LLP
 176.97.74.41,2053,EE,3NT Solutions LLP
+176.97.74.41,8443,EE,3NT Solutions LLP
 185.123.53.176,443,EE,BlueVPS OU
 185.223.170.132,443,EE,Brainoza OU
 185.225.205.98,443,EE,Brainoza OU
@@ -51,6 +49,7 @@
 5.101.180.125,8443,EE,Network for hosting services
 5.101.180.19,8443,EE,IPv6 network for hosting services
 5.181.202.134,443,EE,Brainoza OU
+5.181.202.60,443,EE,Brainoza OU
 5.181.202.75,443,EE,Brainoza OU
 5.189.254.168,2053,EE,Brainoza OU
 5.189.254.168,443,EE,Brainoza OU
